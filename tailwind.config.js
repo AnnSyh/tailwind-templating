@@ -5,6 +5,11 @@ module.exports = {
     "./src/**/*.{html,js}",
     "./src/*.{html,js}",
   ],
+  safelist: [
+    'pt-[64px]',
+    'pb-[40px]',
+    'px-[24px]'
+  ],
   theme: {
     extend: {
       gridTemplateColumns: {
